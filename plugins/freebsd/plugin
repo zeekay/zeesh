@@ -5,7 +5,9 @@ autoload -U ~/.zsh/plugins/osx/func/*(:t)
 
 ## exports
 export LSCOLORS=ExfxcxdxbxegedabagAcEx
-export PATH=~/.bin:~/.ellipsis/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin:/bin:/sbin
+typeset -U path
+path=( $HOME/.local/bin $HOME/.bin $HOME/.ellipsis/bin /usr/local/bin /usr/local/sbin /usr/bin /usr/sbin /bin /sbin $path )
+export PATH
 
 ## alias
 alias ls='ls -AGF'
